@@ -1,0 +1,47 @@
+// Authors: Jonathan Delaney 25259014, Assia de Sousa 20361001
+
+
+Option 2: library book management system
+Book Class
+
+We created a book class with 4 private fields; title, author, ISBN, and isCheckedOut.
+
+We created a public constructor that library staff can access to create books and initialise all fields.
+
+We created getters and setters.We choose to only design getters for title, author, and ISBN as we believe this are permanent aspects of an individual book.
+We designed a getter and a setter for the isCheckedOut as this needs to be changed based on the influence of a member.
+
+We designed a method to check out and return books with validation. This is to prevent a book being checked out if it was already checked out.
+
+
+We also added a print statement that prints all the info about the book and a toString overided statement 
+
+
+
+Library Class
+We created a private list of books.
+
+We added public methods to add and remove books.  We added method to allow users to search by title 
+Created a method that returns a list of books of a specified author
+
+We also have a method that returns a list of all available books.
+Member Class
+Created variables name and book
+Created arraylist called borrowing history
+Created a constructor to give these variables values for a given new Member in the main class
+Created getters for all created variables and array lists
+Created a method about recording a book being borrowed
+Created a method to display borrowing history
+Overided the two string to print member information
+
+
+
+Main Class
+Created a main method 
+Within the main method create book objects,library object, and member objects
+Tested the all the methods in the book class first
+Tested all the methods in the library class next
+Created twolists to receive the .serchbyAuthor and the list available books
+Then tested the members class
+
+
